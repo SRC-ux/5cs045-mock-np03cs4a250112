@@ -1,16 +1,4 @@
 <?php
-$servername = "localhost";
-$username = "np03cs4a250112";
-$password = "GSrXpgExznBzUW";
-$dbname = "np03cs4a250112";
-
-// Create connection
-$conn = new mysqli($servername, $username, $password, $dbname);
-
-// Check connection
-if ($conn->connect_error) {
-  die("Connection failed: " . $conn->connect_error);
-}
 
 $sql = "INSERT INTO exam_book (bookID, title, pages) VALUES (?, '?', ?)";
 
@@ -42,6 +30,7 @@ $conn->close();
 	<meta charset="utf-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1">
 	<title>MOck_exam</title>
+	<link rel="stylesheet" href="style.css">
 </head>
 <body>
 	<h1>Exam books</h1>
